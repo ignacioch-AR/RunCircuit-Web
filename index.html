@@ -8,10 +8,10 @@
 
   <meta
     name="description"
-    content="Mapas de tus recorridos, gráficos de running y ciclismo, sincronización con Garmin Connect, planificación, carreras y comunidad. Usá RunCircuit en Android o desde la web."
+    content="RunCircuit para Android y iPhone: mapas, estadísticas de running y ciclismo, Garmin Connect, carreras y comunidad. Acceso anticipado en iOS mediante TestFlight."
   >
 
-  <link rel="icon" type="image/png" href="assets/runcircuit-rc-favicon.png"><meta name="theme-color" content="#2460ed"><link rel="stylesheet" href="styles.css?v=20261126-0810">
+  <link rel="icon" type="image/png" href="assets/runcircuit-rc-favicon.png"><meta name="theme-color" content="#2460ed"><link rel="stylesheet" href="styles.css?v=20261201-ios">
 </head>
 
 <body class="landing-v5">
@@ -43,7 +43,7 @@
       <div class="hero-text">
 
         <div class="beta-pill">
-          RUNNING · CICLISMO · COMUNIDAD
+          AHORA TAMBIÉN EN iPHONE
         </div>
 
         <h1>
@@ -65,12 +65,14 @@
           Descargar app para Android
         </a>
 
+          <a class="button button-secondary ios-access-button" href="#iphone">Probar en iPhone</a>
+
           <a class="web-access-link" href="https://app.runcircuit.com.ar">Usar versión web</a>
 
           <a class="hero-details-link" href="#pantallas">Conocé la app por dentro</a>
 
         </div>
-        <p class="web-access-note">Gratis · Versión beta v0.8.10 · APK para Android</p>
+        <p class="web-access-note">Gratis · Beta 0.8.10 · Android e iOS<br>iPhone: acceso anticipado por invitación mediante TestFlight.</p>
 
       </div>
 
@@ -621,7 +623,7 @@
     <div>
 
       <span class="download-label">
-        APP GRATUITA PARA ANDROID · VERSIÓN BETA
+        ANDROID E iPHONE · VERSIÓN BETA GRATUITA
       </span>
 
       <h2>
@@ -629,22 +631,34 @@
       </h2>
 
       <p>
-        Descargá la beta 0.8.10 para Android. Sincronizá Garmin, explorá los mapas de tus recorridos y seguí tus kilómetros de running y ciclismo.
+        Elegí cómo usar RunCircuit. Sincronizá Garmin, explorá los mapas de tus recorridos y seguí tus kilómetros de running y ciclismo.
       </p>
 
     </div>
 
-    <div class="download-actions">
-      <a class="download-button" href="https://drive.google.com/file/d/1wAS7e_ci7mWW7mzLizfv60WR5zu5t2Au/view?usp=sharing" target="_blank" rel="noopener noreferrer">Descargar app para Android</a>
-
-      <small>
-        RunCircuit Beta v0.8.10 · APK para Android
-      </small>
-      <p class="download-update-note">¿Ya tenés RunCircuit? Instalá la actualización sin desinstalar. Abrí la app con internet y volvé a abrirla para recibir los últimos ajustes.</p>
-
-      <a class="web-access-link" href="https://app.runcircuit.com.ar">También podés usar la versión web</a>
-
+    <div class="platform-grid">
+      <article class="platform-card" aria-labelledby="android-title">
+        <span class="platform-tag">DESCARGA DIRECTA</span>
+        <h3 id="android-title">Android</h3>
+        <p>Descargá la APK de RunCircuit Beta 0.8.10 e instalala en tu celular.</p>
+        <a class="download-button" href="https://drive.google.com/file/d/1wAS7e_ci7mWW7mzLizfv60WR5zu5t2Au/view?usp=sharing" target="_blank" rel="noopener noreferrer">Descargar para Android</a>
+        <p class="platform-note">¿Ya tenés RunCircuit? Actualizá sin desinstalar. Abrí la app con internet y volvé a abrirla para recibir los últimos ajustes.</p>
+      </article>
+      <article id="iphone" class="platform-card platform-card-ios" aria-labelledby="iphone-title">
+        <span class="platform-tag">NUEVO · ACCESO ANTICIPADO</span>
+        <h3 id="iphone-title">iPhone</h3>
+        <p>La beta para iOS ya está disponible por invitación a través de TestFlight, la app oficial de pruebas de Apple.</p>
+        <ol class="ios-steps">
+          <li>Solicitá tu invitación por correo.</li>
+          <li>Recibí la invitación de Apple e instalá TestFlight desde la App Store.</li>
+          <li>Abrí la invitación e instalá RunCircuit.</li>
+        </ol>
+        <a class="button ios-invitation-button" href="mailto:ignacio@runcircuit.com.ar?subject=Invitaci%C3%B3n%20RunCircuit%20para%20iPhone&amp;body=Hola%2C%20quiero%20probar%20RunCircuit%20en%20mi%20iPhone.%0A%0AMi%20nombre%20es%3A%20%0ACorreo%20donde%20quiero%20recibir%20la%20invitaci%C3%B3n%3A%20">Solicitar invitación para iPhone</a>
+        <p class="platform-note">Se abre tu aplicación de correo. Si preferís, escribinos a <a href="mailto:ignacio@runcircuit.com.ar">ignacio@runcircuit.com.ar</a>.</p>
+        <p class="platform-note">Si ya tenés cuenta, ingresá con tu correo y contraseña habituales. La beta todavía no se descarga directamente desde la App Store.</p>
+      </article>
     </div>
+    <a class="web-access-link platform-web-link" href="https://app.runcircuit.com.ar">También podés usar RunCircuit desde el navegador</a>
 
   </section>
 
@@ -682,7 +696,7 @@
       </p>
 
       <span class="footer-beta">
-        Beta Android · v0.8.10
+        Beta Android e iOS · v0.8.10
       </span>
 
     </div>
@@ -691,6 +705,7 @@
     <div>
 
       <h4>Navegación</h4>
+      <a href="#iphone">Probar en iPhone</a>
       <a href="https://app.runcircuit.com.ar">Usar app web</a>
 
       <a href="#inicio">Inicio</a>
