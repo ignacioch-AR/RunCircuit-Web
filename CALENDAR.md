@@ -1,6 +1,6 @@
 # Calendario público de RunCircuit
 
-Implementación 28/12/2026, rama codex/race-calendar. Preparada, no publicada.
+Publicado28/12/2026 desde main, fuente de funciones bc4bd5f; GitHub Pages52334397126 completó success. Sitio https://runcircuit.com.ar/carreras/. La rama codex/race-calendar conserva la preparación original.
 
 - `/carreras/`: calendario sin login, categorías Calle/Trail/Ultra, distancia deportiva y cercanía por localidad. Datos públicos consultados con la clave anon/publishable del navegador; nunca usar service-role.
 - `/carreras/<uuid>/`: ficha HTML indexable para cada carrera incluida al generar el sitio.
@@ -20,4 +20,4 @@ El módulo `assets/calendar/calendar.mjs` es una copia exacta de `src/features/r
 
 ## Verificación
 
-Pruebas ejecutadas desde el repositorio de app: TypeScript, filtros, SQL con RLS y navegador 1280/320px, fichas y catálogo sin JavaScript. Evidencia en docs/qa/calendar-web-check.json y capturas del repositorio privado de app. Sin instalación/prueba física móvil y sin publicación de este sitio todavía.
+Pruebas ejecutadas desde el repositorio de app: TypeScript, filtros, SQL con RLS y navegador 1280/320px, fichas y catálogo sin JavaScript. Evidencia en docs/qa/calendar-web-check.json y capturas del repositorio privado de app. Publicación comprobada:7 rutas servidas idénticas a los blobs Git (índice, JS/CSS, detalle alternativo, privacidad, sitemap). Prueba física móvil todavía pendiente; la verificación pública no es una instalación en teléfono.
