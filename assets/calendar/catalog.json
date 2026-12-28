@@ -1,0 +1,317 @@
+{
+  "generatedAt": "2026-12-28T12:36:21.800Z",
+  "events": [
+    {
+      "id": "cdbab171-d4ec-4d5f-9265-6cba209f8ffb",
+      "name": "Corrida Aniversario Barrio Norte 2027",
+      "description": "Próxima corrida anunciada por Expertime con modalidades de 3 y 6 km. Inscripciones aún no disponibles al revisar el anuncio.",
+      "event_date": "2027-01-23",
+      "city": "Avellaneda",
+      "province": "Santa Fe",
+      "venue": null,
+      "organizer": null,
+      "official_url": "https://expertime.com.ar/races/332?inscriptos=1",
+      "registration_url": null,
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -29.1175214810381,
+      "longitude": -59.6584720787821,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "46ccca69-eff8-49b0-b56e-9574b32cf1a7",
+          "label": "3K",
+          "distance_km": 3,
+          "race_category": null
+        },
+        {
+          "id": "26d5319e-5302-4771-ac0c-f83e8d31a534",
+          "label": "6K",
+          "distance_km": 6,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "e0f3f127-5db0-4970-bb75-093773a62092",
+      "name": "Empalme Night Run 2027",
+      "description": "Carrera nocturna con 8 km competitivos y 4 km integrativos.",
+      "event_date": "2027-01-23",
+      "city": "Empalme Villa Constitución",
+      "province": "Santa Fe",
+      "venue": "Hipólito Yrigoyen 112",
+      "organizer": null,
+      "official_url": "https://zonaatletismo.com.ar/sportingEvents/33",
+      "registration_url": "https://zonaatletismo.com.ar/sportingEvents/33",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -33.2611690764412,
+      "longitude": -60.3796047256777,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "493a9632-c406-444c-9d2d-9f1e830fdcc7",
+          "label": "4K integrativos",
+          "distance_km": 4,
+          "race_category": null
+        },
+        {
+          "id": "555ace9b-6d60-4a31-b06c-989dc823a5d8",
+          "label": "8K competitivos",
+          "distance_km": 8,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "ff9ff3f7-bce6-46f9-bdb7-0b946311c3c1",
+      "name": "Maratón Nocturna San Agustín 2027",
+      "description": "Carrera nocturna de 4 y 8 km.",
+      "event_date": "2027-01-30",
+      "city": "San Agustín",
+      "province": "Santa Fe",
+      "venue": "Plaza San Martín",
+      "organizer": "SAMCO San Agustín",
+      "official_url": "https://aikepagos.com.ar/payments/expertime/race/318",
+      "registration_url": "https://aikepagos.com.ar/payments/expertime/race/318",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -31.6828736489464,
+      "longitude": -60.9406357226933,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "248fba3c-2e18-420e-897d-f90121f63e32",
+          "label": "4K",
+          "distance_km": 4,
+          "race_category": null
+        },
+        {
+          "id": "a5c53df7-2f75-4b9b-b086-dfbc4563b2d0",
+          "label": "8K",
+          "distance_km": 8,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "c88db2c4-b84d-433e-aad3-c6fa43ac02b0",
+      "name": "Palacios Corre — La Maratón Solidaria 2027",
+      "description": "Primera edición. Carrera solidaria a beneficio de la Escuela Primaria Francisco Ramírez N.º 6062. Según el afiche, la inscripción será donada a la escuela.",
+      "event_date": "2027-01-30",
+      "city": "Palacios",
+      "province": "Santa Fe",
+      "venue": "Av. Pedro Palacios",
+      "organizer": null,
+      "official_url": null,
+      "registration_url": null,
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -30.7085842464352,
+      "longitude": -61.6226524252804,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "c0326765-38db-417c-8343-7f325a1362ea",
+          "label": "5K",
+          "distance_km": 5,
+          "race_category": null
+        },
+        {
+          "id": "871455ce-4b28-453f-b5ee-f53e33f174b5",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "90bf86f3-0dca-452c-bf4f-bbc2b5b0a33a",
+      "name": "XXIII Nocturna Sonder Rosario 2027",
+      "description": "Distancias: 10 km y 4 km. Información verificada en el sitio y reglamento oficiales de Sonder. Inscripciones generales anunciadas desde el 07/01/2027 por Asistiré. Consultar los canales oficiales para disponibilidad y condiciones.",
+      "event_date": "2027-02-27",
+      "city": "Rosario",
+      "province": "Santa Fe",
+      "venue": "Av. Belgrano, frente al mástil mayor del Monumento Nacional a la Bandera",
+      "organizer": "Comisión de Atletismo del Club Son de Rosario / Sonder",
+      "official_url": "https://www.sonder.com.ar/10k-nocturna-sonder-rosario",
+      "registration_url": "https://www.asistire.com.ar/",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -32.9472133838031,
+      "longitude": -60.6331755763544,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "26965140-1be5-4da3-8b24-13254522a55a",
+          "label": "4K",
+          "distance_km": 4,
+          "race_category": null
+        },
+        {
+          "id": "e53cf9d4-3853-44a2-83b3-1cf06eebf15f",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "9e6b0545-d253-4e95-a7d6-dc9bd6addf25",
+      "name": "Schnell Media Maratón Ciudad de Carlos Paz 2027",
+      "description": "15ª edición; 5K participativa y 10K/21K competitivas.",
+      "event_date": "2027-03-14",
+      "city": "Villa Carlos Paz",
+      "province": "Córdoba",
+      "venue": "Playón del Polideportivo Municipal",
+      "organizer": null,
+      "official_url": "https://mmcpaz.misiondxt.com/",
+      "registration_url": "https://mmcpaz.misiondxt.com/",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -31.4179169402695,
+      "longitude": -64.4940291640464,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "8c4f99e1-889b-430f-818c-7cd72ff7b6e8",
+          "label": "5K",
+          "distance_km": 5,
+          "race_category": null
+        },
+        {
+          "id": "1805f5f6-cb3e-4fbd-a69d-7e85b99d043e",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        },
+        {
+          "id": "829f5d7c-5725-4329-860a-d744ade803a0",
+          "label": "21K",
+          "distance_km": 21,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "b731a9ca-2f36-4ec9-9a6a-6e553295b240",
+      "name": "Maratón Solidaria Alma 2027",
+      "description": "Carrera solidaria con distancias de 3, 5 y 10 km.",
+      "event_date": "2027-03-20",
+      "city": "Esperanza",
+      "province": "Santa Fe",
+      "venue": null,
+      "organizer": "Alma en Acción",
+      "official_url": "https://www.asistire.com.ar/es/eventos/inscribir/id/240/maraton-solidaria-alma-2027",
+      "registration_url": "https://www.asistire.com.ar/es/eventos/inscribir/id/240/maraton-solidaria-alma-2027",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -31.4488900966564,
+      "longitude": -60.9301528760774,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "bbf32ded-9478-4834-89c3-6fa4651118ee",
+          "label": "3K",
+          "distance_km": 3,
+          "race_category": null
+        },
+        {
+          "id": "c32605ff-e049-409d-aa4c-338a4ae055cb",
+          "label": "5K",
+          "distance_km": 5,
+          "race_category": null
+        },
+        {
+          "id": "bf9bbef6-81e2-4ae0-8e60-7917782bab00",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "ae4f884a-5add-4840-8b55-9e04db01340e",
+      "name": "Maratón Internacional de Mendoza 2027",
+      "description": "25ª edición; distintos lugares y horarios de largada según distancia.",
+      "event_date": "2027-05-02",
+      "city": "Mendoza",
+      "province": "Mendoza",
+      "venue": null,
+      "organizer": null,
+      "official_url": "https://maratondemendoza.com/2027/",
+      "registration_url": "https://atlas.eventick.com.ar/evento/467",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -32.8897325533642,
+      "longitude": -68.8444442314254,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "56899894-3318-4a60-bbad-4db7869d50bb",
+          "label": "4K",
+          "distance_km": 4,
+          "race_category": null
+        },
+        {
+          "id": "b5d01079-e4bd-46ad-8818-60412c3d4377",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        },
+        {
+          "id": "08303d63-5dff-4a7e-b5ef-de47357e85c4",
+          "label": "21K",
+          "distance_km": 21,
+          "race_category": null
+        },
+        {
+          "id": "2f853c6a-ec52-4f78-afe2-8ddbdb19e1a9",
+          "label": "42K",
+          "distance_km": 42.195,
+          "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "6ae61e31-c4c9-4291-9749-e800c7ffe156",
+      "name": "Maratón Internacional de la Bandera Rosario 2027",
+      "description": "25ª edición. 42K a las 08:00; horario del 10K por confirmar.",
+      "event_date": "2027-06-27",
+      "city": "Rosario",
+      "province": "Santa Fe",
+      "venue": "Monumento Nacional a la Bandera",
+      "organizer": null,
+      "official_url": "https://42krosario.com.ar/2027/",
+      "registration_url": "https://42krosario.com.ar/2027/",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -32.9472133838031,
+      "longitude": -60.6331755763544,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-28T12:28:35.476516+00:00",
+      "race_event_distances": [
+        {
+          "id": "afb4e97f-69c8-4b68-8586-e651e22e2db1",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": null
+        },
+        {
+          "id": "d30924c7-5b49-4484-912c-23a5ec2aa9ab",
+          "label": "42K",
+          "distance_km": 42.195,
+          "race_category": null
+        }
+      ]
+    }
+  ]
+}

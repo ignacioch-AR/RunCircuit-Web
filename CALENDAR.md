@@ -1,0 +1,23 @@
+# Calendario público de RunCircuit
+
+Implementación 28/12/2026, rama codex/race-calendar. Preparada, no publicada.
+
+- `/carreras/`: calendario sin login, categorías Calle/Trail/Ultra, distancia deportiva y cercanía por localidad. Datos públicos consultados con la clave anon/publishable del navegador; nunca usar service-role.
+- `/carreras/<uuid>/`: ficha HTML indexable para cada carrera incluida al generar el sitio.
+- `/carreras/detalle/?id=<uuid>`: acceso funcional para nuevas carreras aprobadas después de generar el sitio. La lista viva usa esta ruta hasta la próxima generación estática; evita enlaces rotos.
+- La lista y las fichas consultan `get_public_race_calendar` en Supabase; sólo devuelve carreras aprobadas y seleccionadas para publicación por un administrador. No participantes ni perfiles.
+- El HTML inicial permite leer el catálogo sin JavaScript. Si no se logra actualizar, muestra la fecha de la copia disponible y un aviso. Georef sólo recibe nombres de localidades y datos técnicos de conexión; no GPS.
+
+## Actualizar páginas indexables antes de publicar
+
+```powershell
+node scripts/build-calendar.mjs
+```
+
+Sólo lee el catálogo aprobado. Genera HTML, catalog.json y sitemap.xml; no agrega carreras. Después revisar y guardar esos archivos. Las aprobaciones nuevas ya se ven con JavaScript y tienen el detalle alternativo, pero conviene regenerar HTML para que también tengan ficha propia indexable. Retirar páginas estáticas publicadas antiguas si se retira definitivamente una carrera; el cliente comprueba disponibilidad y oculta fichas retiradas al actualizar, pero el HTML sin JavaScript requiere regeneración/retiro de archivos.
+
+El módulo `assets/calendar/calendar.mjs` es una copia exacta de `src/features/races/calendar.mjs` del repositorio de la app (rama codex/portable-workspace). Mantener la igualdad de bytes al modificar filtros. Las carreras por etapas no se clasifican automáticamente como Ultra por sumar kilómetros.
+
+## Verificación
+
+Pruebas ejecutadas desde el repositorio de app: TypeScript, filtros, SQL con RLS y navegador 1280/320px, fichas y catálogo sin JavaScript. Evidencia en docs/qa/calendar-web-check.json y capturas del repositorio privado de app. Sin instalación/prueba física móvil y sin publicación de este sitio todavía.
