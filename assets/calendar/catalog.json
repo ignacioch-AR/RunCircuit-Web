@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:10:38.904Z",
+  "generatedAt": "2026-12-29T18:58:45.586Z",
   "events": [
     {
       "id": "cdbab171-d4ec-4d5f-9265-6cba209f8ffb",
@@ -246,6 +246,44 @@
           "label": "10K",
           "distance_km": 10,
           "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "5cef99c6-cfe6-49ff-bd9a-47c2e90d0da1",
+      "name": "Media Maratón 21K Santa Fe 2027",
+      "description": "Segunda edición de la carrera de calle, con modalidades 21K, 10K y 5K. El recorrido pasa por la Costanera, el Puente Colgante y el Puerto. La largada es a las 7:00 y la llegada es en el mismo predio, el Centro Deportivo Municipal.",
+      "event_date": "2027-03-07",
+      "city": "Santa Fe",
+      "province": "Santa Fe",
+      "venue": "Centro Deportivo Municipal, Av. Almirante Brown 5294, Costanera Oeste",
+      "organizer": "21K Santa Fe",
+      "official_url": "https://21ksantafe.com.ar/",
+      "registration_url": "https://etickets.com.ar/21-k-santa-fe-2027/",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -31.6574749533861,
+      "longitude": -60.7104784410123,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T18:57:09.068007+00:00",
+      "race_event_distances": [
+        {
+          "id": "bda69782-cec5-4570-8ed2-34f2f86f27e7",
+          "label": "5K",
+          "distance_km": 5,
+          "race_category": "calle"
+        },
+        {
+          "id": "8fe88c6b-76ef-4319-85ef-dbc3a4d1bf6b",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": "calle"
+        },
+        {
+          "id": "5c31a4f7-7e86-40cc-8367-0f7fddb22339",
+          "label": "21K",
+          "distance_km": 21,
+          "race_category": "calle"
         }
       ]
     },
