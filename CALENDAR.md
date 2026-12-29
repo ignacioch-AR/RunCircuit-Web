@@ -21,3 +21,9 @@ El módulo `assets/calendar/calendar.mjs` es una copia exacta de `src/features/r
 ## Verificación
 
 Pruebas ejecutadas desde el repositorio de app: TypeScript, filtros, SQL con RLS y navegador 1280/320px, fichas y catálogo sin JavaScript. Evidencia en docs/qa/calendar-web-check.json y capturas del repositorio privado de app. Publicación comprobada:7 rutas servidas idénticas a los blobs Git (índice, JS/CSS, detalle alternativo, privacidad, sitemap). Prueba física móvil todavía pendiente; la verificación pública no es una instalación en teléfono.
+
+## Actualización automática · 29/12/2026
+
+El calendario y las fichas consultan el catálogo público al abrir, cada60 segundos mientras la pestaña está visible y al regresar a ella. Retorno con límite de15 segundos y una única consulta en curso; recuperación de internet fuerza un intento. No hay consultas periódicas en segundo plano. Se conservan filtros/localidad, datos de la última consulta exitosa y DOM si no cambió el catálogo. Una falla informa sin vaciar la lista y se reintenta automáticamente. El módulo de entrada lleva versión de caché refresh1; recargar una vez las pestañas abiertas antes de esta publicación.
+
+Prueba local `node scripts/check-calendar-refresh.mjs`: nuevos datos por intervalo y retorno, filtros conservados, DOM intacto sin cambios, falla conserva datos, recuperación online, eventos de retorno limitados y pestaña oculta sin consultas. API simulada; no escrituras en Supabase. Cambio exclusivo del calendario público web; no requiere compilación ni OTA móvil.
