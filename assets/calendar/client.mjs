@@ -1,5 +1,5 @@
 import { filterCalendar, distanceBetween, validPoint } from './calendar.mjs';
-import { card, detail } from './site.mjs?v=20261229-personality1';
+import { card, detail } from './site.mjs?v=20261229-contact1';
 import { API_URL, PUBLIC_KEY } from './config.mjs';
 const initial = JSON.parse(document.getElementById('calendar-data').textContent);
 let events = initial.events;
@@ -14,13 +14,15 @@ let lastAttempt = -Infinity;
 let lastUpdated = initial.generatedAt;
 let displayedDetail = initial.event;
 let detailLoaded = !initial.dynamicDetail;
-const filters = { category:'all', distance:'all', radius:null, origin:null };
+const filters = { category:'all', distance:'all', radius:null, origin:null, search:'' };
+const normalizeSearch = text => String(text || '').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('es-AR').trim();
 const $ = id => document.getElementById(id);
 let searchVersion=0;
 let searchTimer;
 function render() {
-  const list = filterCalendar(events,filters);
-  $('races').innerHTML=list.length?list.map(e=>card(e,filters,generatedIds)).join(''):'<div class="empty"><h2>No hay carreras con estos filtros.</h2><p>Probá otra distancia, categoría o ampliá el radio.</p><button type="button" data-reset>Limpiar filtros</button></div>';
+  const query = normalizeSearch(filters.search);
+  const list = filterCalendar(events.filter(event => !query || normalizeSearch([event.name,event.city,event.province].join(' ')).includes(query)),filters);
+  $('races').innerHTML=list.length?list.map(e=>card(e,filters,generatedIds)).join(''):'<div class="empty"><h2>No hay carreras con estos filtros.</h2><p>Probá otra búsqueda, distancia, categoría o ampliá el radio.</p><button type="button" data-reset>Limpiar filtros</button></div>';
   $('result-count').textContent=`${list.length} ${list.length===1?'carrera próxima':'carreras próximas'}`;
   const missing=events.filter(e=>distanceBetween(filters.origin,e)===null).length;
   $('missing-locations').textContent=filters.radius!==null&&missing?`${missing} carreras sin ubicación disponible quedan fuera del filtro de cercanía.`:'';
@@ -28,8 +30,9 @@ function render() {
   $('distance').value=filters.distance;$('radius').value=filters.radius===null?'all':String(filters.radius);
   $('filter-summary').textContent = [filters.distance !== 'all' ? $('distance').selectedOptions[0].textContent : '', filters.radius !== null ? `Hasta ${filters.radius} km` : ''].filter(Boolean).join(' · ') || 'Sin filtros adicionales';
 }
-function reset() {filters.category='all';filters.distance='all';filters.radius=null;render();}
+function reset() {filters.category='all';filters.distance='all';filters.radius=null;filters.search='';$('race-search').value='';render();}
 if(!isDetail) {
+  $('race-search').addEventListener('input', event => { filters.search = event.target.value; render(); });
   document.querySelectorAll('[data-category]').forEach(b=>b.addEventListener('click',()=>{filters.category=b.dataset.category;render();}));
   $('distance').addEventListener('change',e=>{filters.distance=e.target.value;render();});
   $('radius').addEventListener('change',e=>{filters.radius=e.target.value==='all'?null:Number(e.target.value);render();});

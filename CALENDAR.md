@@ -35,3 +35,9 @@ Categorías con emoji y color: Calle🏃azul, Trail⛰️verde, Ultra🔥naranja
 Invitación destacada «Proponé una carrera» enlaza al formulario existente de RunCircuit; conserva sus requisitos normales de cuenta/moderación, sin crear un formulario público inseguro. También hay acceso al pie. No nuevas carreras, cambios Supabase, permisos, dependencias ni cambios móviles.
 
 Regenerados índice/fichas/sitemap desde13 carreras públicas; versiones de CSS/entrada/import del módulo de presentación evitan mezclar caché antigua. Pruebas `check-calendar-refresh.mjs` y navegador desde repositorio app: categorías, filtros combinados, panel plegable/resumen, columna compacta, CTA, detalle,320px sin desbordar y lectura sin JavaScript. Capturas/evidencia calendar-personality-20261229 en docs/qa del repositorio privado de app.
+
+## Propuestas/contacto y búsqueda ·29/12
+
+El CTA «Proponé una carrera» lleva a una sección con tres alternativas: ficha de carrera, formulario breve existente de comentarios en contexto calendario (ambos con cuenta RunCircuit), o correo a soporte@runcircuit.com.ar sin cuenta. Los enlaces de app incorporan from=calendar-web para volver al calendario público. No se agregaron APIs anónimas ni nuevos permisos. No envío automático de mails desde la web: el enlace mailto abre el cliente elegido por la persona.
+
+Buscador por nombre, localidad o provincia, sin distinguir mayúsculas/tildes, combinado con categoría/distancia/radio y conservado durante autoactualización. Limpiar filtros también limpia búsqueda. Sin carga de carreras ni descarga/publicación automática de imágenes.
