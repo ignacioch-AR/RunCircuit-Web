@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:36:21.800Z",
+  "generatedAt": "2026-12-29T11:56:33.719Z",
   "events": [
     {
       "id": "cdbab171-d4ec-4d5f-9265-6cba209f8ffb",
@@ -130,6 +130,94 @@
       ]
     },
     {
+      "id": "479ff955-99f1-427a-a9f2-b4a0653904b5",
+      "name": "Isquitipe Trail 2027",
+      "description": "Trail en Río Ceballos y la Reserva Hídrica Natural Parque La Quebrada. Modalidades anunciadas: 7K, 12K, 21K, 30K y 42K. El reglamento informa trazados aproximados de 7,3; 13,9; 23,1; 31,2 y 42 km, respectivamente. Consultá horarios y condiciones de cada modalidad en la fuente oficial.",
+      "event_date": "2027-02-21",
+      "city": "Río Ceballos",
+      "province": "Córdoba",
+      "venue": "Predio UOM · Av. San Martín 8715, zona La Quebrada",
+      "organizer": null,
+      "official_url": "https://isquitipetrail.com.ar/",
+      "registration_url": "https://isquitipetrail.com.ar/",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -31.1697501304772,
+      "longitude": -64.3175041693725,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T11:56:05.717481+00:00",
+      "race_event_distances": [
+        {
+          "id": "a535e287-d87a-451c-806d-7a1ca3926b1f",
+          "label": "7K",
+          "distance_km": 7,
+          "race_category": "trail"
+        },
+        {
+          "id": "ac7c10ec-b545-4feb-bc05-ddcccb57e6f3",
+          "label": "12K",
+          "distance_km": 12,
+          "race_category": "trail"
+        },
+        {
+          "id": "fb0c3eb4-6d7d-4afc-8638-2495c1053675",
+          "label": "21K",
+          "distance_km": 21,
+          "race_category": "trail"
+        },
+        {
+          "id": "3868ac18-acf2-477a-b25e-8b4f2789891f",
+          "label": "30K",
+          "distance_km": 30,
+          "race_category": "trail"
+        },
+        {
+          "id": "d8e72765-56c5-4dbe-b4be-fd5baa70c2d8",
+          "label": "42K",
+          "distance_km": 42,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "06bed8ad-7f1d-468a-a12f-2e66a8456c15",
+      "name": "Alpa Trail Running 2027",
+      "description": "Trail running en Alpa Corral con modalidades anunciadas de 7K, 14K y 21K. La competencia a pie se realiza el 27 de febrero; es distinta de la prueba de MTB del día siguiente. Consultá acreditación, largadas y condiciones con la organización.",
+      "event_date": "2027-02-27",
+      "city": "Alpa Corral",
+      "province": "Córdoba",
+      "venue": null,
+      "organizer": null,
+      "official_url": "https://lavueltaalpacorral.com.ar/2027/",
+      "registration_url": "https://lavueltaalpacorral.com.ar/2027/inscripciones/?d=running",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -32.6921124082415,
+      "longitude": -64.7235966023545,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T11:56:05.717481+00:00",
+      "race_event_distances": [
+        {
+          "id": "bbc2f247-e9cf-4263-a786-d6adc6bbff5c",
+          "label": "7K",
+          "distance_km": 7,
+          "race_category": "trail"
+        },
+        {
+          "id": "fff768d7-875a-44c6-8831-ca2deab6ca6a",
+          "label": "14K",
+          "distance_km": 14,
+          "race_category": "trail"
+        },
+        {
+          "id": "32848bfe-fd11-4013-b935-fca5a8f87127",
+          "label": "21K",
+          "distance_km": 21,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
       "id": "90bf86f3-0dca-452c-bf4f-bbc2b5b0a33a",
       "name": "XXIII Nocturna Sonder Rosario 2027",
       "description": "Distancias: 10 km y 4 km. Información verificada en el sitio y reglamento oficiales de Sonder. Inscripciones generales anunciadas desde el 07/01/2027 por Asistiré. Consultar los canales oficiales para disponibilidad y condiciones.",
@@ -158,6 +246,62 @@
           "label": "10K",
           "distance_km": 10,
           "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "4ccaa035-741e-45aa-a355-7c4c94fadc3b",
+      "name": "Bariloche100 2027",
+      "description": "Carrera de montaña en San Carlos de Bariloche. Modalidades anunciadas: 12K, 28K y 42K de trail, y 57K, 80K y 100K de ultra. Las llegadas son en el Centro Cívico y los lugares y horarios de largada dependen de cada distancia. Confirmá el cronograma y las condiciones en el sitio oficial.",
+      "event_date": "2027-03-13",
+      "city": "San Carlos de Bariloche",
+      "province": "Río Negro",
+      "venue": "Llegada en el Centro Cívico · largadas según modalidad",
+      "organizer": null,
+      "official_url": "https://bariloche100.com/",
+      "registration_url": "https://bariloche100.com/inscripcion.html",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -41.1341966851001,
+      "longitude": -71.3109583115248,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T11:56:05.717481+00:00",
+      "race_event_distances": [
+        {
+          "id": "6e96941b-5c4c-4651-8d0d-89902ebcb4d4",
+          "label": "12K",
+          "distance_km": 12,
+          "race_category": "trail"
+        },
+        {
+          "id": "ceda6acb-0beb-4780-b387-0d72e7e5005e",
+          "label": "28K",
+          "distance_km": 28,
+          "race_category": "trail"
+        },
+        {
+          "id": "f473eae9-8fa2-451d-a2da-5722723e7fa2",
+          "label": "42K",
+          "distance_km": 42,
+          "race_category": "trail"
+        },
+        {
+          "id": "5984d1f8-de9f-4430-b284-aa8d8ac3c6ff",
+          "label": "57K",
+          "distance_km": 57,
+          "race_category": "ultra"
+        },
+        {
+          "id": "61fc74ac-12dc-4463-940f-db5c5d11a457",
+          "label": "80K",
+          "distance_km": 80,
+          "race_category": "ultra"
+        },
+        {
+          "id": "ae35973a-6e27-4607-9c34-20a4884713d2",
+          "label": "100K",
+          "distance_km": 100,
+          "race_category": "ultra"
         }
       ]
     },
@@ -234,6 +378,56 @@
           "label": "10K",
           "distance_km": 10,
           "race_category": null
+        }
+      ]
+    },
+    {
+      "id": "dde87623-1447-4c1f-9fcb-4d0ac69aacf9",
+      "name": "El Reto al Cañón del Atuel 2027",
+      "description": "Trail en la zona de Valle Grande y el Cañón del Atuel, San Rafael, Mendoza. Modalidades anunciadas: 6K, 12K, 22K, 30K y 42K. El filtro de cercanía utiliza el centro de San Rafael como referencia aproximada; la competencia se desarrolla en Valle Grande. Consultá el lugar de largada, los horarios y las condiciones con la organización.",
+      "event_date": "2027-04-03",
+      "city": "San Rafael",
+      "province": "Mendoza",
+      "venue": "Valle Grande · Cañón del Atuel, San Rafael",
+      "organizer": null,
+      "official_url": "https://www.elretotrail.com.ar/",
+      "registration_url": "https://www.elretotrail.com.ar/inscripciones",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -34.612861378454,
+      "longitude": -68.330416983816,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T11:56:05.717481+00:00",
+      "race_event_distances": [
+        {
+          "id": "78358df0-c52a-410b-bc2e-1eda8f2a65c5",
+          "label": "6K",
+          "distance_km": 6,
+          "race_category": "trail"
+        },
+        {
+          "id": "d6cec24b-e022-471b-948b-13a539a7bda6",
+          "label": "12K",
+          "distance_km": 12,
+          "race_category": "trail"
+        },
+        {
+          "id": "a911475b-1637-4784-a63a-7c16f2361f14",
+          "label": "22K",
+          "distance_km": 22,
+          "race_category": "trail"
+        },
+        {
+          "id": "426defaa-187d-4667-a1cb-b31c88982317",
+          "label": "30K",
+          "distance_km": 30,
+          "race_category": "trail"
+        },
+        {
+          "id": "a2605713-c4dd-42cc-8433-05b938fa6700",
+          "label": "42K",
+          "distance_km": 42,
+          "race_category": "trail"
         }
       ]
     },
