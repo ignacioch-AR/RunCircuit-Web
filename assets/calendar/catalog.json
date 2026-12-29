@@ -1,6 +1,304 @@
 {
-  "generatedAt": "2026-12-29T18:58:45.586Z",
+  "generatedAt": "2026-12-29T19:04:52.293Z",
   "events": [
+    {
+      "id": "ee02130b-24b2-42c3-8d57-efbff9759ff3",
+      "name": "Cross Country Villa del Dique 2027",
+      "description": "Cross country en Villa del Dique, Calamuchita. La organización anuncia 3K, 8K y 15K.",
+      "event_date": "2027-01-08",
+      "city": "Villa del Dique",
+      "province": "Córdoba",
+      "venue": null,
+      "organizer": "Hare Trail",
+      "official_url": "https://haretrail.ar/cross-county-villa-de-dique/",
+      "registration_url": "https://haretrail.ar/cross-county-villa-de-dique/",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -32.1763512233751,
+      "longitude": -64.4569384953227,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "fa0651b4-4207-47d2-8fa8-35d4b7bf49ee",
+          "label": "3K",
+          "distance_km": 3,
+          "race_category": "trail"
+        },
+        {
+          "id": "5614f403-692f-4586-ab03-7042192c4071",
+          "label": "8K",
+          "distance_km": 8,
+          "race_category": "trail"
+        },
+        {
+          "id": "7635322f-ecaf-469b-8276-10fc05a930b8",
+          "label": "15K",
+          "distance_km": 15,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "3f6594a1-6e5d-4e07-a67f-20c99aa40184",
+      "name": "Cruce Tandilia 2027",
+      "description": "Programa del 8 al 10 de enero. Viernes 8: Tandil Vertical a las 16:30, reservado a inscriptos del Cruce. Sábado 9: largada de 8K, 15K y primera etapa de 30K y 50K a las 17:00. Domingo 10: segunda etapa a las 8:00. Los 30K se dividen en 15+15 km y los 50K en 25+25 km. Las modalidades 8K y 15K del sábado tienen una sola etapa.",
+      "event_date": "2027-01-08",
+      "city": "Tandil",
+      "province": "Buenos Aires",
+      "venue": "Sierras de Tandil · largadas según cronograma",
+      "organizer": "Cruce Tandilia",
+      "official_url": "https://crucetandilia.com.ar/cronograma/",
+      "registration_url": "https://www.crucetandilia.com.ar/inscripciones",
+      "race_category": "trail",
+      "race_format": "stages",
+      "latitude": -37.3286954825526,
+      "longitude": -59.1368975569569,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "96bb8bb6-4ab6-446e-b885-807e28f483ba",
+          "label": "8K · sábado 9",
+          "distance_km": 8,
+          "race_category": "trail"
+        },
+        {
+          "id": "4f3438ed-20cd-452e-9cdb-a4cda2110ca4",
+          "label": "15K · sábado 9",
+          "distance_km": 15,
+          "race_category": "trail"
+        },
+        {
+          "id": "b28956b9-1925-49a9-95ea-eee274e9ab89",
+          "label": "30K · 15+15 km, dos etapas",
+          "distance_km": 30,
+          "race_category": "trail"
+        },
+        {
+          "id": "63973097-30ee-46eb-88b1-22e209abf32f",
+          "label": "50K · 25+25 km, dos etapas",
+          "distance_km": 50,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "3bde1aee-7e55-4112-9da8-8ba2434bd8a0",
+      "name": "Desafío Agreste Patagonia 2027",
+      "description": "Trail en Cerro Centinela el sábado 9 de enero, con modalidades de 6 y 12 km. Consultá horarios y acreditación en la ficha del organizador.",
+      "event_date": "2027-01-09",
+      "city": "Cerro Centinela",
+      "province": "Chubut",
+      "venue": "Cerro Centinela",
+      "organizer": "Desafío Agreste Patagonia",
+      "official_url": "https://cronometrajeinstantaneo.com/sitios/desafio-agreste-patagonia-2027",
+      "registration_url": "https://cronometrajeinstantaneo.com/sitios/desafio-agreste-patagonia-2027",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": null,
+      "longitude": null,
+      "location_source": null,
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "7533a622-606a-4886-8fb6-8c3980069a11",
+          "label": "6K",
+          "distance_km": 6,
+          "race_category": "trail"
+        },
+        {
+          "id": "9fc15648-dbe5-4576-b6f3-fc3baaf9fafe",
+          "label": "12K",
+          "distance_km": 12,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "9f877be6-1880-44a6-bb7b-86f828fabc33",
+      "name": "Maratón Internacional de Reyes 2027",
+      "description": "Carrera de calle. Largada 10K a las 20:00 en San Lorenzo y Sarmiento, y 5K a las 20:20 en Urquiza y Tucumán. Llegada de ambas modalidades en el Corsódromo.",
+      "event_date": "2027-01-09",
+      "city": "Concordia",
+      "province": "Entre Ríos",
+      "venue": "Llegada en el Corsódromo de Concordia",
+      "organizer": "Municipalidad de Concordia",
+      "official_url": "https://web.concordia.gob.ar/noticias/se-habilito-el-pago-on-line-de-las-inscripciones-para-la-maraton-internacional-de-reyes",
+      "registration_url": "https://www.encarrera.com.ar/reyes/?encarrera=informacion",
+      "race_category": "calle",
+      "race_format": "continuous",
+      "latitude": -31.3919648167661,
+      "longitude": -58.0170077848337,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "40815225-2f01-43f0-9848-a04623976c40",
+          "label": "5K",
+          "distance_km": 5,
+          "race_category": "calle"
+        },
+        {
+          "id": "0fbd0b50-64e0-4b34-a3eb-524ce16fd1e5",
+          "label": "10K",
+          "distance_km": 10,
+          "race_category": "calle"
+        }
+      ]
+    },
+    {
+      "id": "34265b7c-15ce-49af-a880-09b43ff86bc5",
+      "name": "Maratón del Desierto Pinamar 2027",
+      "description": "Carrera sobre playa y médanos. Largada a las 8:00 en Bunge y playa. Modalidades 5K Playa, 10K Norte y 15K Médanos. Los 5K son participativos.",
+      "event_date": "2027-01-10",
+      "city": "Pinamar",
+      "province": "Buenos Aires",
+      "venue": "Av. Bunge y playa",
+      "organizer": "Maratón del Desierto",
+      "official_url": "https://agenda.pinamar.gob.ar/evento/maraton-del-desierto/",
+      "registration_url": "https://administration.eventols.com/p/maraton-del-desierto-pinamar",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -37.1110811163979,
+      "longitude": -56.8652336891716,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "8445e70e-fee9-445e-81a5-2c2458593c6d",
+          "label": "5K Playa",
+          "distance_km": 5,
+          "race_category": "trail"
+        },
+        {
+          "id": "112a7c2a-e2b2-4a74-a69a-d8736e2b1fa2",
+          "label": "10K Norte",
+          "distance_km": 10,
+          "race_category": "trail"
+        },
+        {
+          "id": "a54fff91-9f3e-4b07-9064-4350307379e5",
+          "label": "15K Médanos",
+          "distance_km": 15,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "ccd2cc9d-13c7-436a-b8a4-fe3e53fa2c1b",
+      "name": "Pino Hachado Trail 2027",
+      "description": "Trail en la zona de Pino Hachado, con sede en el Puesto Las Lengas y recorridos de 7, 15 y 30 km.",
+      "event_date": "2027-01-10",
+      "city": "Pino Hachado",
+      "province": "Neuquén",
+      "venue": "Puesto Las Lengas, zona de Las Lajas",
+      "organizer": "Pino Hachado Trail",
+      "official_url": "https://cronometrajeinstantaneo.com/sitios/pino-hachado-trail",
+      "registration_url": "https://cronometrajeinstantaneo.com/inscripciones/pino-hachado-trail",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": null,
+      "longitude": null,
+      "location_source": null,
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "d486b6b4-be51-4565-a377-ee56b06697ae",
+          "label": "7K",
+          "distance_km": 7,
+          "race_category": "trail"
+        },
+        {
+          "id": "46b232b6-0571-4f52-8f47-b28a3920ba54",
+          "label": "15K",
+          "distance_km": 15,
+          "race_category": "trail"
+        },
+        {
+          "id": "62e977e9-5366-43e2-9ba2-67044c7e8b2b",
+          "label": "30K",
+          "distance_km": 30,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "e48a09fd-cb82-49cf-ba3e-03b3ef493f45",
+      "name": "Gran Desafío Alem Rural Running 2027",
+      "description": "Prueba rural en Leandro N. Alem, con largada anunciada a las 8:00. Modalidades competitivas de 6K y 12K, y correcaminata de 2K. Consultá la plataforma por el estado de la inscripción.",
+      "event_date": "2027-01-17",
+      "city": "Leandro N. Alem",
+      "province": "San Luis",
+      "venue": null,
+      "organizer": "Club Deportivo Junior",
+      "official_url": "https://www.sanluisrun.com.ar/evento/gran-desafio-alem-rural-running/",
+      "registration_url": "https://cronometrajeinstantaneo.com/inscripciones/alem-rural-running",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -32.4862569541599,
+      "longitude": -66.053015683134,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "8fb7ac8e-0956-414c-a0f4-82f617918e77",
+          "label": "2K · correcaminata",
+          "distance_km": 2,
+          "race_category": "trail"
+        },
+        {
+          "id": "518e6b4d-ad27-4828-8dc0-ebecc50f0d0e",
+          "label": "6K",
+          "distance_km": 6,
+          "race_category": "trail"
+        },
+        {
+          "id": "e3db9bb6-4bac-4a8c-82fc-4ac3f3fbc54d",
+          "label": "12K",
+          "distance_km": 12,
+          "race_category": "trail"
+        }
+      ]
+    },
+    {
+      "id": "e225e54e-4931-4e62-a314-c4fb2e0a264c",
+      "name": "Alturas de Punilla — La Nocturna 2027",
+      "description": "Carrera nocturna en La Cumbre. Largada conjunta a las 19:30. Los 8K y 15K son competitivos y los 5K participativos.",
+      "event_date": "2027-01-23",
+      "city": "La Cumbre",
+      "province": "Córdoba",
+      "venue": null,
+      "organizer": "Municipalidad de La Cumbre · Área de Deportes",
+      "official_url": "https://mytime.com.ar/Inscripcion/AlturasdePunilla",
+      "registration_url": "https://mytime.com.ar/Inscripcion/AlturasdePunilla",
+      "race_category": "trail",
+      "race_format": "continuous",
+      "latitude": -30.9821337813884,
+      "longitude": -64.4941975929075,
+      "location_source": "Georef: centro de localidad",
+      "calendar_verified_at": "2026-12-29T19:04:18.014085+00:00",
+      "race_event_distances": [
+        {
+          "id": "b423778f-94f8-4d4b-a4db-c83220bf1af6",
+          "label": "5K · participativa",
+          "distance_km": 5,
+          "race_category": "trail"
+        },
+        {
+          "id": "0d43e803-ec1c-40ad-a412-f8830f6bd9ca",
+          "label": "8K",
+          "distance_km": 8,
+          "race_category": "trail"
+        },
+        {
+          "id": "64666f73-debe-4f55-be62-521b137c125e",
+          "label": "15K",
+          "distance_km": 15,
+          "race_category": "trail"
+        }
+      ]
+    },
     {
       "id": "cdbab171-d4ec-4d5f-9265-6cba209f8ffb",
       "name": "Corrida Aniversario Barrio Norte 2027",
