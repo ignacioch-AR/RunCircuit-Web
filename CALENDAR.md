@@ -27,3 +27,11 @@ Pruebas ejecutadas desde el repositorio de app: TypeScript, filtros, SQL con RLS
 El calendario y las fichas consultan el catálogo público al abrir, cada60 segundos mientras la pestaña está visible y al regresar a ella. Retorno con límite de15 segundos y una única consulta en curso; recuperación de internet fuerza un intento. No hay consultas periódicas en segundo plano. Se conservan filtros/localidad, datos de la última consulta exitosa y DOM si no cambió el catálogo. Una falla informa sin vaciar la lista y se reintenta automáticamente. El módulo de entrada lleva versión de caché refresh1; recargar una vez las pestañas abiertas antes de esta publicación.
 
 Prueba local `node scripts/check-calendar-refresh.mjs`: nuevos datos por intervalo y retorno, filtros conservados, DOM intacto sin cambios, falla conserva datos, recuperación online, eventos de retorno limitados y pestaña oculta sin consultas. API simulada; no escrituras en Supabase. Cambio exclusivo del calendario público web; no requiere compilación ni OTA móvil.
+
+## Presentación compacta · 29/12/2026
+
+Categorías con emoji y color: Calle🏃azul, Trail⛰️verde, Ultra🔥naranja. Etiquetas siempre visibles además del color, incluyendo eventos mixtos. Listado centrado de una columna, ancho máximo880px y tarjetas compactas (prueba escritorio: menos120px de alto). Categorías fuera del panel plegable; distancia/localidad/radio dentro de details/summary nativo, cerrado inicialmente y operable con teclado. El resumen informa distancia/radio activos aun cerrado. No se pierden filtros al plegar ni durante autoactualización.
+
+Invitación destacada «Proponé una carrera» enlaza al formulario existente de RunCircuit; conserva sus requisitos normales de cuenta/moderación, sin crear un formulario público inseguro. También hay acceso al pie. No nuevas carreras, cambios Supabase, permisos, dependencias ni cambios móviles.
+
+Regenerados índice/fichas/sitemap desde13 carreras públicas; versiones de CSS/entrada/import del módulo de presentación evitan mezclar caché antigua. Pruebas `check-calendar-refresh.mjs` y navegador desde repositorio app: categorías, filtros combinados, panel plegable/resumen, columna compacta, CTA, detalle,320px sin desbordar y lectura sin JavaScript. Capturas/evidencia calendar-personality-20261229 en docs/qa del repositorio privado de app.

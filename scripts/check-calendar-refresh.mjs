@@ -18,6 +18,7 @@ try {
  await page.goto(`http://127.0.0.1:${server.address().port}/carreras/`);
  await page.waitForFunction(()=>document.querySelectorAll('.race-card').length===1);
  await page.getByRole('button',{name:'Trail',exact:true}).click();
+ await page.locator('#advanced-filters summary').click();
  await page.locator('#distance').selectOption('medium');
  const unchanged=await page.locator('.race-card').first().elementHandle();
  await page.clock.fastForward(60_000);

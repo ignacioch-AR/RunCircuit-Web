@@ -1,5 +1,5 @@
 import { filterCalendar, distanceBetween, validPoint } from './calendar.mjs';
-import { card, detail } from './site.mjs';
+import { card, detail } from './site.mjs?v=20261229-personality1';
 import { API_URL, PUBLIC_KEY } from './config.mjs';
 const initial = JSON.parse(document.getElementById('calendar-data').textContent);
 let events = initial.events;
@@ -26,6 +26,7 @@ function render() {
   $('missing-locations').textContent=filters.radius!==null&&missing?`${missing} carreras sin ubicación disponible quedan fuera del filtro de cercanía.`:'';
   document.querySelectorAll('[data-category]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===filters.category)));
   $('distance').value=filters.distance;$('radius').value=filters.radius===null?'all':String(filters.radius);
+  $('filter-summary').textContent = [filters.distance !== 'all' ? $('distance').selectedOptions[0].textContent : '', filters.radius !== null ? `Hasta ${filters.radius} km` : ''].filter(Boolean).join(' · ') || 'Sin filtros adicionales';
 }
 function reset() {filters.category='all';filters.distance='all';filters.radius=null;render();}
 if(!isDetail) {
