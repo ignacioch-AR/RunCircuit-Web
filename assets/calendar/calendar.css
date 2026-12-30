@@ -41,3 +41,8 @@ html{scroll-behavior:smooth}.missing-race-link{display:inline-flex;align-items:c
 .race-grid:has(.nearby) .race-card{height:120px}
 @media(max-width:680px){.calendar-intro-row{gap:8px}.calendar-intro-row .lead{font-size:11px;line-height:1.45}.missing-race-link{flex-shrink:0;min-height:32px;padding:4px 7px;font-size:10px}.race-thumbnail{width:46px;flex-basis:46px;height:60px}.race-card{gap:7px}.calendar-layout{gap:14px}}
 @media(min-width:681px){.race-copy h2{font-size:14px}.race-heading .badges{margin-top:2px}}
+.filter-body{gap:10px;padding-bottom:10px}
+.filter-body label{gap:0}
+.filter-body input,.filter-body select{height:38px;min-height:38px;padding:7px 10px;font-size:14px}
+.filter-body>.hint{font-size:11px;line-height:1.4}
+.filter-body>.text-button{min-height:30px;font-size:12px}

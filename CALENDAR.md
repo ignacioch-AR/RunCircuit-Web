@@ -1,5 +1,9 @@
 # Calendario público de RunCircuit
 
+## Filtros compactos y distancias clásicas ·30/12/2026
+
+Se retiraron los rótulos visibles de distancia/localidad/cercanía, conservando labels accesibles; campos38px, separación menor y placeholder «Tu localidad (3 letras o más)». Mantiene todas las opciones anteriores y suma Media Maratón (21km:21–21,1) y Maratón (42km:42–42,195), aceptando distancias redondeadas/oficiales del catálogo. Lógica compartida calendar.mjs igual en ambos repositorios; la publicación web no implica nueva OTA móvil. Pruebas de límites, filtros reales, resumen y panel320/367/1280 correctas. Recursos filters3.
+
 ## Ajuste compacto ·30/12/2026
 
 Subtítulo continuo «Calle, Trail y Ultra. Explorá…», botón a la derecha, buscador38px sin rótulo visible (etiqueta accesible conservada). Tarjetas104px con miniatura contenida y espacios constantes para título/badges/localidad/distancias; títulos largos con máximo dos líneas y texto completo disponible al abrir la carrera. Al mostrar cercanía, todas pasan a120px para conservar esa línea. Miniatura móvil46×60px, sin alterar la altura por proporciones del flyer. Pruebas320/367/1280px: igualdad de alturas, buscador/etiqueta, encabezado, imágenes y navegación correctos; actualización automática sin cambios. Versión de recursos compact2.
