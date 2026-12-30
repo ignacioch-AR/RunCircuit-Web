@@ -18,6 +18,12 @@ try{
   await page.setViewportSize({width,height:900});await page.goto(base+'/carreras/');
   await page.waitForSelector('.race-card');
   assert.equal(await page.locator('.race-card').count(),events.length);
+  const heights=await page.locator('.race-card').evaluateAll(cards=>cards.map(c=>c.getBoundingClientRect().height));assert.ok(heights.every(h=>h===104),'all cards use the same compact height');
+  assert.equal(await page.locator('#race-search').evaluate(e=>e.getBoundingClientRect().height),38);
+  assert.equal(await page.getByLabel('Buscar carrera',{exact:true}).count(),1);
+  assert.equal(await page.locator('.calendar-search .sr-only').evaluate(e=>e.getBoundingClientRect().height),1);
+  assert.equal(await page.locator('.calendar-tagline').count(),0);
+  assert.ok((await page.locator('.calendar-intro-row .lead').textContent()).startsWith('Calle, Trail y Ultra. Explorá'));
   assert.equal(await page.locator('.race-thumbnail img').count(),5);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'no horizontal overflow');
   const title=await page.locator('.calendar-title').evaluate(el=>{const r=document.createRange();r.selectNodeContents(el);return {lines:r.getClientRects().length,width:el.scrollWidth,available:el.clientWidth};});
@@ -26,7 +32,7 @@ try{
   const status=await page.locator('#load-status').boundingBox(),propose=await page.locator('#proponer-carrera').boundingBox();assert.ok(status.y>propose.y+propose.height);
   await page.locator('.race-thumbnail img').evaluateAll(imgs=>imgs.forEach(img=>img.loading='eager'));
   await page.waitForFunction(()=>[...document.querySelectorAll('.race-thumbnail img')].every(i=>i.complete&&i.naturalWidth>0));
-  await page.screenshot({path:path.join(qa,`calendar-images-20261230-${width}.png`),fullPage:true});
+  await page.screenshot({path:path.join(qa,`calendar-compact-20261230-${width}.png`),fullPage:true});
  }
  await page.waitForFunction(()=>[...document.querySelectorAll('.race-thumbnail img')].every(i=>i.complete&&i.naturalWidth>0),{timeout:20000});
  const first=await page.locator('.race-card').first().getAttribute('href');await page.goto(base+first);assert.equal(await page.locator('.race-flyer img').count(),1);
@@ -37,6 +43,6 @@ try{
  for(const url of ['javascript:alert(1)','https://evil.example/test.png','https://dxvhuiafmmgaxueianzs.supabase.co/storage/v1/object/public/moderation-submissions/test.png'])assert.equal(flyerUrl({flyer_url:url}),null);
  assert.ok(!card({...events[0],name:'<img src=x onerror=alert(1)>'},{category:'all',distance:'all',origin:null,radius:null}).includes('<img src=x'));
  assert.deepEqual(errors,[]);
- await fs.writeFile(path.join(qa,'calendar-images-20261230.json'),JSON.stringify({checkedAt:new Date().toISOString(),events:events.length,approvedFlyers:5,viewportWidths:[320,367,1280],checks:['single-line title','integrated proposal link','status at bottom','five real loaded images','detail flyer','no-JS flyers','broken image fallback','safe approved-media URLs','escaped names'],errors},null,2)+'\n');
+ await fs.writeFile(path.join(qa,'calendar-compact-20261230.json'),JSON.stringify({checkedAt:new Date().toISOString(),events:events.length,approvedFlyers:5,viewportWidths:[320,367,1280],checks:['single-line title','integrated proposal link','status at bottom','five real loaded images','detail flyer','no-JS flyers','broken image fallback','safe approved-media URLs','escaped names'],errors},null,2)+'\n');
  console.log('PASS calendar images/layout: 25 events, 5 approved flyers, mobile/desktop, detail, no-JS, fallback and URL restrictions.');
 }finally{await browser.close();await new Promise(r=>server.close(r));}

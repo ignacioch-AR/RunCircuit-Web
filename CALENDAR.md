@@ -1,5 +1,9 @@
 # Calendario público de RunCircuit
 
+## Ajuste compacto ·30/12/2026
+
+Subtítulo continuo «Calle, Trail y Ultra. Explorá…», botón a la derecha, buscador38px sin rótulo visible (etiqueta accesible conservada). Tarjetas104px con miniatura contenida y espacios constantes para título/badges/localidad/distancias; títulos largos con máximo dos líneas y texto completo disponible al abrir la carrera. Al mostrar cercanía, todas pasan a120px para conservar esa línea. Miniatura móvil46×60px, sin alterar la altura por proporciones del flyer. Pruebas320/367/1280px: igualdad de alturas, buscador/etiqueta, encabezado, imágenes y navegación correctos; actualización automática sin cambios. Versión de recursos compact2.
+
 ## Encabezado y flyers ·30/12/2026
 
 Título en una línea con tamaño adaptable incluso a320px; «¿Falta una carrera?» integrado a la derecha de «Calle, Trail y Ultra», sin fila independiente. Aviso de actualización al pie, conservando role=status y mensajes de error. Se mantiene navegación y contacto al pie.

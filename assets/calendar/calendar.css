@@ -11,7 +11,7 @@ html{scroll-behavior:smooth}.missing-race-link{display:inline-flex;align-items:c
 
 /* Single-line title, integrated proposal action, and approved event thumbnails. */
 .calendar-title{font-size:clamp(16px,4.8vw,34px);white-space:nowrap;letter-spacing:-.65px;max-width:none}
-.calendar-intro-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.calendar-intro-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 12px}
 .calendar-intro-row .lead{margin:0;font-size:14px}
 .calendar-tagline{font-size:14px;color:var(--muted);margin:5px 0 18px}
 .race-thumbnail{width:64px;height:80px;flex:0 0 64px;position:relative;overflow:hidden;border-radius:7px;background:var(--category-soft,var(--soft));align-self:center}
@@ -23,3 +23,21 @@ html{scroll-behavior:smooth}.missing-race-link{display:inline-flex;align-items:c
 .race-flyer figcaption{font-size:12px;color:var(--muted);margin-top:7px}
 #load-status{margin-top:24px;margin-bottom:0}
 @media(max-width:680px){.calendar-intro-row .lead,.calendar-tagline{font-size:12px}.missing-race-link{font-size:11px;min-height:34px;padding:5px 8px}.race-thumbnail{width:54px;flex-basis:54px;height:72px}.race-card{gap:8px}.race-heading{gap:5px}.race-copy h2{font-size:13px}.race-date{min-width:33px}.race-date strong{font-size:19px}}
+
+/* Consistent compact cards: text and flyer share fixed slots. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.calendar-search{gap:0}
+#race-search{min-height:38px;height:38px;padding:7px 10px;font-size:14px}
+.filter-section{gap:8px}
+.race-card{height:104px;padding-top:8px;padding-bottom:8px}
+.race-thumbnail{height:64px;width:52px;flex-basis:52px}
+.race-heading{display:block}
+.race-copy h2{font-size:13px;line-height:1.25;min-height:2.5em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.race-heading .badges{margin-top:3px;flex-wrap:nowrap;height:17px;overflow:hidden}
+.race-heading .badge{padding:1px 6px;line-height:1.3}
+.race-meta{display:block;margin-top:3px}
+.race-meta p,.race-meta .distances{font-size:11px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.race-copy .nearby{line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.race-grid:has(.nearby) .race-card{height:120px}
+@media(max-width:680px){.calendar-intro-row{gap:8px}.calendar-intro-row .lead{font-size:11px;line-height:1.45}.missing-race-link{flex-shrink:0;min-height:32px;padding:4px 7px;font-size:10px}.race-thumbnail{width:46px;flex-basis:46px;height:60px}.race-card{gap:7px}.calendar-layout{gap:14px}}
+@media(min-width:681px){.race-copy h2{font-size:14px}.race-heading .badges{margin-top:2px}}

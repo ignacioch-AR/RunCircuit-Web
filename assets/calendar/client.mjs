@@ -1,5 +1,5 @@
 import { filterCalendar, distanceBetween, validPoint } from './calendar.mjs';
-import { card, detail } from './site.mjs?v=20261230-images1';
+import { card, detail } from './site.mjs?v=20261230-compact2';
 import { API_URL, PUBLIC_KEY } from './config.mjs';
 const initial = JSON.parse(document.getElementById('calendar-data').textContent);
 let events = initial.events;
