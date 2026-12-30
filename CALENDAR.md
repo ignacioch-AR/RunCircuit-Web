@@ -1,5 +1,7 @@
 # Calendario público de RunCircuit
 
+30/12 · Retirado el texto explicativo «Distancia aproximada en línea recta… No requiere GPS» del panel de filtros a pedido del titular. Se mantiene el cálculo y Limpiar filtros. Recursos filters4.
+
 ## Filtros compactos y distancias clásicas ·30/12/2026
 
 Se retiraron los rótulos visibles de distancia/localidad/cercanía, conservando labels accesibles; campos38px, separación menor y placeholder «Tu localidad (3 letras o más)». Mantiene todas las opciones anteriores y suma Media Maratón (21km:21–21,1) y Maratón (42km:42–42,195), aceptando distancias redondeadas/oficiales del catálogo. Lógica compartida calendar.mjs igual en ambos repositorios; la publicación web no implica nueva OTA móvil. Pruebas de límites, filtros reales, resumen y panel320/367/1280 correctas. Recursos filters3.

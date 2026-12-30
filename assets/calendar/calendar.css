@@ -45,4 +45,4 @@ html{scroll-behavior:smooth}.missing-race-link{display:inline-flex;align-items:c
 .filter-body label{gap:0}
 .filter-body input,.filter-body select{height:38px;min-height:38px;padding:7px 10px;font-size:14px}
 .filter-body>.hint{font-size:11px;line-height:1.4}
-.filter-body>.text-button{min-height:30px;font-size:12px}
+.filter-body>.text-button{min-height:30px;font-size:12px;grid-column:1/-1;justify-self:start}
