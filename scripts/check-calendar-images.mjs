@@ -10,6 +10,7 @@ const {events}=JSON.parse(await fs.readFile('assets/calendar/catalog.json','utf8
 for(const n of [21,21.097,21.0975,21.1])assert.ok(distanceMatches(n,'half-marathon'));
 for(const n of [42,42.195])assert.ok(distanceMatches(n,'marathon'));
 for(const n of [10,20,25,30,50]){assert.ok(!distanceMatches(n,'half-marathon'));assert.ok(!distanceMatches(n,'marathon'));}
+const flyerCount=events.filter(e=>flyerUrl(e)).length;
 const root=process.cwd(),qa=path.resolve('../workspace/docs/qa');
 const server=http.createServer(async(req,res)=>{try{let file=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(!file.startsWith(root+path.sep))throw Error();if((await fs.stat(file)).isDirectory())file=path.join(file,'index.html');res.setHeader('Content-Type',file.endsWith('.mjs')?'text/javascript':file.endsWith('.css')?'text/css':'text/html');res.end(await fs.readFile(file));}catch{res.statusCode=404;res.end();}});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -28,7 +29,7 @@ try{
   assert.equal(await page.locator('.calendar-search .sr-only').evaluate(e=>e.getBoundingClientRect().height),1);
   assert.equal(await page.locator('.calendar-tagline').count(),0);
   assert.ok((await page.locator('.calendar-intro-row .lead').textContent()).startsWith('Calle, Trail y Ultra. Explorá'));
-  assert.equal(await page.locator('.race-thumbnail img').count(),5);
+  assert.equal(await page.locator('.race-thumbnail img').count(),flyerCount);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'no horizontal overflow');
   const title=await page.locator('.calendar-title').evaluate(el=>{const r=document.createRange();r.selectNodeContents(el);return {lines:r.getClientRects().length,width:el.scrollWidth,available:el.clientWidth};});
   assert.equal(title.lines,1);assert.ok(title.width<=title.available);
@@ -48,10 +49,10 @@ try{
  await page.goto(base+'/carreras/');await page.locator('.missing-race-link').click();await page.waitForTimeout(600);assert.equal(new URL(page.url()).hash,'#proponer-carrera');
  await page.getByRole('button',{name:'Trail',exact:true}).click();assert.ok(await page.locator('.race-thumbnail').count()>0);
  await page.locator('.race-thumbnail img').first().evaluate(img=>img.dispatchEvent(new Event('error')));assert.equal(await page.locator('.race-thumbnail img[hidden]').count(),1);
- const offline=await browser.newContext({javaScriptEnabled:false});const nojs=await offline.newPage();await nojs.goto(base+'/carreras/');assert.equal(await nojs.locator('.race-thumbnail img').count(),5);await offline.close();
+ const offline=await browser.newContext({javaScriptEnabled:false});const nojs=await offline.newPage();await nojs.goto(base+'/carreras/');assert.equal(await nojs.locator('.race-thumbnail img').count(),flyerCount);await offline.close();
  for(const url of ['javascript:alert(1)','https://evil.example/test.png','https://dxvhuiafmmgaxueianzs.supabase.co/storage/v1/object/public/moderation-submissions/test.png'])assert.equal(flyerUrl({flyer_url:url}),null);
  assert.ok(!card({...events[0],name:'<img src=x onerror=alert(1)>'},{category:'all',distance:'all',origin:null,radius:null}).includes('<img src=x'));
  assert.deepEqual(errors,[]);
- await fs.writeFile(path.join(qa,'calendar-filters-20261230.json'),JSON.stringify({checkedAt:new Date().toISOString(),events:events.length,approvedFlyers:5,viewportWidths:[320,367,1280],checks:['single-line title','integrated proposal link','status at bottom','five real loaded images','detail flyer','no-JS flyers','broken image fallback','safe approved-media URLs','escaped names'],errors},null,2)+'\n');
- console.log('PASS calendar images/layout: 25 events, 5 approved flyers, mobile/desktop, detail, no-JS, fallback and URL restrictions.');
+ await fs.writeFile(path.join(qa,'calendar-filters-20261230.json'),JSON.stringify({checkedAt:new Date().toISOString(),events:events.length,approvedFlyers:flyerCount,viewportWidths:[320,367,1280],checks:['single-line title','integrated proposal link','status at bottom','five real loaded images','detail flyer','no-JS flyers','broken image fallback','safe approved-media URLs','escaped names'],errors},null,2)+'\n');
+ console.log('PASS calendar images/layout: 25 events, approved flyers, mobile/desktop, detail, no-JS, fallback and URL restrictions.');
 }finally{await browser.close();await new Promise(r=>server.close(r));}

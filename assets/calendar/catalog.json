@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:16:41.420Z",
+  "generatedAt": "2026-12-30T12:24:30.459Z",
   "events": [
     {
       "id": "ee02130b-24b2-42c3-8d57-efbff9759ff3",
@@ -197,7 +197,7 @@
       "venue": "Puesto Las Lengas, zona de Las Lajas",
       "latitude": null,
       "province": "Neuquén",
-      "flyer_url": null,
+      "flyer_url": "https://dxvhuiafmmgaxueianzs.supabase.co/storage/v1/object/public/moderation-approved/904b1ba4-1e41-4e7c-b148-58e1c32f5348/75f1492d-228a-46ec-8593-176521aefdc9/2b32aed0-1829-445a-a1a5-63f47233007a.png",
       "longitude": null,
       "organizer": "Pino Hachado Trail",
       "event_date": "2027-01-10",
@@ -794,7 +794,7 @@
       "venue": null,
       "latitude": -32.8897325533642,
       "province": "Mendoza",
-      "flyer_url": null,
+      "flyer_url": "https://dxvhuiafmmgaxueianzs.supabase.co/storage/v1/object/public/moderation-approved/904b1ba4-1e41-4e7c-b148-58e1c32f5348/d586e9b2-6c7e-4414-821a-de340f8e11ca/bc1d806a-9e06-41ae-8daf-8e47c1781765.png",
       "longitude": -68.8444442314254,
       "organizer": null,
       "event_date": "2027-05-02",
