@@ -5,6 +5,7 @@ import http from 'node:http';
 import { pathToFileURL } from 'node:url';
 const { chromium } = await import(pathToFileURL(path.resolve('../tmp/calendar-qa/node_modules/playwright/index.mjs')));
 const root=process.cwd();
+const { filterCalendar } = await import('../assets/calendar/calendar.mjs');
 const {events}=JSON.parse(await fs.readFile('assets/calendar/catalog.json','utf8'));
 const trails=events.filter(e=>e.race_category==='trail');
 let payload=[trails[0]], calls=0, fail=false;
@@ -14,7 +15,7 @@ const browser=await chromium.launch({channel:'chrome',headless:true});
 try {
  const page=await browser.newPage(); const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.clock.install();
- await page.route('**/rest/v1/rpc/get_public_race_calendar',async route=>{calls++;await route.fulfill({status:fail?503:200,contentType:'application/json',body:JSON.stringify(fail?{}:payload)});});
+ await page.route('**/rest/v1/rpc/get_public_race_calendar_with_images',async route=>{calls++;await route.fulfill({status:fail?503:200,contentType:'application/json',body:JSON.stringify(fail?{}:payload)});});
  await page.goto(`http://127.0.0.1:${server.address().port}/carreras/`);
  await page.waitForFunction(()=>document.querySelectorAll('.race-card').length===1);
  await page.getByRole('button',{name:'Trail',exact:true}).click();
@@ -42,7 +43,7 @@ try {
  await page.clock.fastForward(120_000);assert.equal(calls,before,'hidden tab does not poll');
  payload=trails;
  await page.evaluate(()=>{Object.defineProperty(document,'visibilityState',{configurable:true,value:'visible'});document.dispatchEvent(new Event('visibilitychange'));});
- await page.waitForFunction(()=>document.querySelectorAll('.race-card').length===4);
+ await page.waitForFunction(expectedCount=>document.querySelectorAll('.race-card').length===expectedCount, filterCalendar(payload,{category:'trail',distance:'medium',radius:null,origin:null}).length);
  assert.deepEqual(errors,[]);
  console.log('PASS refresh: new data after 60s, filters retained, unchanged DOM retained, failed fetch retains data, online recovery, return throttle, no hidden polling, refresh on return.');
 } finally {await browser.close();await new Promise(r=>server.close(r));}

@@ -1,5 +1,15 @@
 # Calendario público de RunCircuit
 
+## Encabezado y flyers ·30/12/2026
+
+Título en una línea con tamaño adaptable incluso a320px; «¿Falta una carrera?» integrado a la derecha de «Calle, Trail y Ultra», sin fila independiente. Aviso de actualización al pie, conservando role=status y mensajes de error. Se mantiene navegación y contacto al pie.
+
+Las tarjetas incorporan miniatura junto a la fecha, flyer completo ampliable en el detalle y recuadro por categoría cuando falta imagen. Sólo se aceptan URLs HTTPS del almacenamiento público moderation-approved de RunCircuit. Imágenes con carga diferida, tamaño reservado y fallback ante error, sin scripts inline. No se descargan flyers desde calendarios externos ni se aprueban imágenes nuevas.
+
+El nuevo RPC aditivo get_public_race_calendar_with_images conserva la selección y paginación del RPC original con RLS/security invoker y sólo agrega flyer_url aprobado; el RPC anterior sigue intacto para clientes existentes. Migración remota20261230114842, preparada en el repositorio privado de app. Catálogo regenerado:25 carreras y5flyers (Villa del Dique, Reyes, Pinamar, Alturas de Punilla, Carlos Paz). Otros20 aún sin flyer aprobado; no se presentan imágenes genéricas como fotos del evento. Nuevas imágenes aprobadas se incorporan con la reconsulta automática normal. Regenerar HTML cuando corresponda para lectura sin JS.
+
+Pruebas: check-calendar-images.mjs en320/367/1280px, imágenes reales cargadas, detalle, CTA, fallback, URLs rechazadas y lectura sin JS; check-calendar-refresh.mjs y batería de filtros/navegación con API pública real desde repositorio app. Capturas y evidencia en docs/qa/calendar-images-20261230* del repositorio privado. Cambio de web pública; no OTA ni compilación móvil o envío a tiendas.
+
 Publicado28/12/2026 desde main, fuente de funciones bc4bd5f; GitHub Pages52334397126 completó success. Sitio https://runcircuit.com.ar/carreras/. La rama codex/race-calendar conserva la preparación original.
 
 - `/carreras/`: calendario sin login, categorías Calle/Trail/Ultra, distancia deportiva y cercanía por localidad. Datos públicos consultados con la clave anon/publishable del navegador; nunca usar service-role.

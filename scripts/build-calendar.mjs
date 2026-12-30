@@ -7,7 +7,7 @@ import { page, escapeHtml } from '../assets/calendar/site.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const events=[];let offset=0;
 while(true){
-  const response=await fetch(`${API_URL}/rest/v1/rpc/get_public_race_calendar`,{method:'POST',headers:{apikey:PUBLIC_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_limit:200,p_offset:offset}),signal:AbortSignal.timeout(15000)});
+  const response=await fetch(`${API_URL}/rest/v1/rpc/get_public_race_calendar_with_images`,{method:'POST',headers:{apikey:PUBLIC_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_limit:200,p_offset:offset}),signal:AbortSignal.timeout(15000)});
   if(!response.ok)throw new Error(`Calendar query failed: ${response.status}`);
   const batch=await response.json();events.push(...batch);if(batch.length<200)break;offset+=200;
 }

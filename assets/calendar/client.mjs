@@ -1,5 +1,5 @@
 import { filterCalendar, distanceBetween, validPoint } from './calendar.mjs';
-import { card, detail } from './site.mjs?v=20261229-contact2';
+import { card, detail } from './site.mjs?v=20261230-images1';
 import { API_URL, PUBLIC_KEY } from './config.mjs';
 const initial = JSON.parse(document.getElementById('calendar-data').textContent);
 let events = initial.events;
@@ -17,6 +17,10 @@ let detailLoaded = !initial.dynamicDetail;
 const filters = { category:'all', distance:'all', radius:null, origin:null, search:'' };
 const normalizeSearch = text => String(text || '').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('es-AR').trim();
 const $ = id => document.getElementById(id);
+// A missing image must not leave a broken-image icon or affect navigation.
+document.addEventListener('error', event => {
+  if (event.target instanceof HTMLImageElement && event.target.closest('.race-thumbnail')) event.target.hidden = true;
+}, true);
 let searchVersion=0;
 let searchTimer;
 function render() {
@@ -65,7 +69,7 @@ async function fetchEvents() {
   if(isDetail && !detailId) throw new Error('Missing event ID');
   const result=[];let offset=0;
   while(true){
-    const response=await fetch(`${API_URL}/rest/v1/rpc/get_public_race_calendar`,{method:'POST',cache:'no-store',headers:{apikey:PUBLIC_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_event:detailId||null,p_limit:200,p_offset:offset}),signal:AbortSignal.timeout(10000)});
+    const response=await fetch(`${API_URL}/rest/v1/rpc/get_public_race_calendar_with_images`,{method:'POST',cache:'no-store',headers:{apikey:PUBLIC_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_event:detailId||null,p_limit:200,p_offset:offset}),signal:AbortSignal.timeout(10000)});
     if(!response.ok)throw new Error('calendar');
     const batch=await response.json();result.push(...batch);if(batch.length<200)break;offset+=200;
   }
